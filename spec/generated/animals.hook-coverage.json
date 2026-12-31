@@ -1815,6 +1815,13 @@
       "hookFamily": "standard",
       "capabilities": [],
       "hooks": []
+    },
+    {
+      "key": "xuanfeng",
+      "coat": "xuanfeng",
+      "hookFamily": "standard",
+      "capabilities": [],
+      "hooks": []
     }
   ]
 }

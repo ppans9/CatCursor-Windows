@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "formatVersion": {
+    "major": 1,
+    "minor": 0
+  },
+  "converter": {
+    "name": "cc-animal-converter",
+    "version": "0.2.0"
+  },
+  "hookCompiler": {
+    "version": "0.2.0"
+  },
+  "upstream": {
+    "commit": "50f9cbd147aa98ba9d61cfeff6cad5a8e76769d5",
+    "files": [
+      {
+        "path": "Resources/upstream/breed_rest.cjs",
+        "sha256": "46ad28c0c09539def51dfea2a3d5090249d7aa433304389ba3351895d77ccedd"
+      },
+      {
+        "path": "Resources/upstream/calico.js",
+        "sha256": "0958c9cb2d5c9088985dc57045a5177616715731fb24a216f8770d7521cabff5"
+      },
+      {
+        "path": "Resources/upstream/cat_models.cjs",
+        "sha256": "e6d1c1dd58a94179bcb916a0e7fbe9f0e695007e32630bd318a8ea30b81e9014"
+      },
+      {
+        "path": "Resources/upstream/cat.js",
+        "sha256": "2537c9e4adf93a461a7621a97929c4d0274c49e7c53da93d4899126900aadc62"
+      },
+      {
+        "path": "Resources/upstream/golden.js",
+        "sha256": "45dce2b40682cc52f47aa12fb472270298dcccd80415c17b8299ba16ee07c2c4"
+      },
+      {
+        "path": "Resources/upstream/silver_rest.cjs",
+        "sha256": "588085de5855db0984f8ff539097028be7e67002bff94aae8c70ce0174fa1310"
+      },
+      {
+        "path": "src/animation_contract.h",
+        "sha256": "a5a035f34a0c9c6e2d5fbd03da4d47e4deeb52ee6ba2eb2dc221377ad7f6b103"
+      },
+      {
+        "path": "src/rig/pose_clips.h",
+        "sha256": "71e172a7af7ad79005619d2c819d99130326cd189bdb78739a575e0bf91bda4b"
+      },
+      {
+        "path": "src/rig/skins.json",
+        "sha256": "14d9a39f279bf2a8862e90ff4ca3d898bfb068207be99ab039108c6847da9fa1"
+      },
+      {
+        "path": "tools/rig/skins.cjs",
+        "sha256": "976430e507d4fb5a610bc2cec2e6a12f1c837c04876655ef28c36efd4488b2b1"
+      }
+    ]
+  },
+  "pack": {
+    "file": "baitang-test.ccpack",
+    "sha256": "8647e3fcdcbbdf194350b873535c6202a5ad4eb2f2019e369164504cb1edf114",
+    "sizeBytes": 1357416,
+    "sectionCount": 13
+  },
+  "pool": {
+    "frames": 4562,
+    "clips": 26,
+    "tailRefs": 0,
+    "uniqueTailCurves": 0,
+    "hookPrograms": 0,
+    "capabilities": 0
+  },
+  "skins": [
+    {
+      "key": "baitang",
+      "coat": "baitang",
+      "hookFamily": "standard",
+      "contentHash": "7a001f35977f82390873e0334824e8fbaf86d78ab0e051977513189e6ec3a8b6",
+      "capabilities": [],
+      "hooks": [],
+      "clips": [
+        {
+          "id": "baitang.clip.idle",
+          "contentHash": "b7184c0d91411602ba7859af81326d730f205cf35fc5de550bc82e808ffdd9bf",
+          "contract": "clip.idle"
+        },
+        {
+          "id": "baitang.clip.walk",
+          "contentHash": "5ee88481a5fb9650616728a879981f33b6c61995eaae4d3498e62d6ff56741fa",
+          "contract": "clip.walk"
+        },
+        {
+          "id": "baitang.clip.run",
+          "contentHash": "6e4822639973cd9a9a24115fec4dc0a95a4d500ac69fd180639270da9012ec97",
+          "contract": "clip.run"
+        },
+        {
+          "id": "baitang.clip.sit",
+          "contentHash": "361193e6bda6e6c49bca90273709ec289c40a3f6bcc1a570f7114704c8d6c42b",
+          "contract": "clip.sit"
+        },
+        {
+          "id": "baitang.clip.loading",
+          "contentHash": "76aab0565fd6ea8d428711e035205b8505940b5bebe4cbbf6f684330ef6160e9",
+          "contract": "clip.loading"
+        },
+        {
+          "id": "baitang.clip.lieDown",
+          "contentHash": "7a2b2edbc2fc2fa6beb94e24bf37c64f72742adc39012ef252afed07737c7fc5",
+          "contract": "clip.lieDown"
+        },
+        {
+          "id": "baitang.clip.sleep",
+          "contentHash": "75495fa62d2c6b8eefdd6de75a37ae755ad83c274e807984bb15e6ef12efeaaf",
+          "contract": "clip.sleep"
+        },
+        {
+          "id": "baitang.clip.wake",
+          "contentHash": "61acf66339be33245053388092486839fcfdc6902be99e984dfa3a7941220e90",
+          "contract": "clip.wake"
+        },
+        {
+          "id": "baitang.clip.pawLeft",
+          "contentHash": "ad8ee6b774c8727fb5a527f17533acf0ff2694d5b0a304493ae82a138cf64624",
+          "contract": "clip.pawLeft"
+        },
+        {
+          "id": "baitang.clip.pawRight",
+          "contentHash": "5a1547e187059d53a79c16dee24ebb3e612af9e386c5eeed4f8cb8cb212a8853",
+          "contract": "clip.pawRight"
+        },
+        {
+          "id": "baitang.clip.pawBoth",
+          "contentHash": "a0002c93a160b16d381a8f78d5b9722999aa52506b82e3fcab77f43fcf1ef32d",
+          "contract": "clip.pawBoth"
+        },
+        {
+          "id": "baitang.clip.spinFall",
+          "contentHash": "126db4e5d1b15c5e37c0d77fb381a80da07ff595d3775f38167dbeebe0c15dad",
+          "contract": "clip.spinFall"
+        },
+        {
+          "id": "baitang.clip.purr360",
+          "contentHash": "55ad92cac585a10a35e4c703aa44f15a81583ca4889076b40ce43e69011419d7",
+          "contract": "clip.purr360"
+        },
+        {
+          "id": "baitang.clip.stretch",
+          "contentHash": "2f975e855cb273f12bf5b8d1af0df8f3bb1dd271e8430ceecb1ac675dc0abe01",
+          "contract": "clip.stretch"
+        },
+        {
+          "id": "baitang.clip.meow",
+          "contentHash": "a64ac21a145fdf3dfa1e317ea8a707276335c9d819a7476a2d7c86d6469864ca",
+          "contract": "clip.meow"
+        },
+        {
+          "id": "baitang.clip.roll",
+          "contentHash": "ca0b05108a9f5945d4c56be6022c0aa01e73c2df0d660ac320f2c0458420207c",
+          "contract": "clip.roll"
+        },
+        {
+          "id": "baitang.nk.pushIdle",
+          "contentHash": "08b071c2c7a3fa4590d96c1daa96047456f3d8af4224c7e582bde3877c3fb80a",
+          "contract": "nk.pushIdle"
+        },
+        {
+          "id": "baitang.nk.idle",
+          "contentHash": "312fe3541d2e3e72310310fff98d550282085038e13ecea01247e33a04405392",
+          "contract": "nk.idle"
+        },
+        {
+          "id": "baitang.nk.slowWalk",
+          "contentHash": "c9bf58442bfb84cede601c1c469beca667ef87f04d901e565a45fcf4b6d9af96",
+          "contract": "nk.slowWalk"
+        },
+        {
+          "id": "baitang.nk.lastStep",
+          "contentHash": "0b4973bbf50ab68bf4644893fd75da73b73372fa64e467f6ee65dfeb0b3028f8",
+          "contract": "nk.lastStep"
+        },
+        {
+          "id": "baitang.nk.pushLastStep",
+          "contentHash": "9ccac9b9805fc61224675df96cfcdbf719dbd581abd65b9c8ff8a6b1d42760db",
+          "contract": "nk.pushLastStep"
+        },
+        {
+          "id": "baitang.nk.pushSlowWalk",
+          "contentHash": "15345cb7dbba1574bb26628801d3f1623052fab5512358dd82496d46dc761f64",
+          "contract": "nk.pushSlowWalk"
+        },
+        {
+          "id": "baitang.nk.pushWalk",
+          "contentHash": "c8df0d55272f6ecaa758f38fe036290281ccb188720d43ed9f6330c76fb2e5ba",
+          "contract": "nk.pushWalk"
+        },
+        {
+          "id": "baitang.nk.pushRun",
+          "contentHash": "f84605da5336cea654115f2df116f648935dd88f0fd8f6a0f9000f034a07c331",
+          "contract": "nk.pushRun"
+        },
+        {
+          "id": "baitang.nk.roll",
+          "contentHash": "7844eaea7b3966325e8cf68ef697a44cbf46cf16aadbc7ddbf9e11464b3f9fe2",
+          "contract": "nk.roll"
+        },
+        {
+          "id": "baitang.nk.spinFall",
+          "contentHash": "5355d15cde8227e467d955bb5feed1fc9b6841f6e879fc6c6b1e20ca078aaea2",
+          "contract": "nk.spinFall"
+        }
+      ]
+    }
+  ]
+}

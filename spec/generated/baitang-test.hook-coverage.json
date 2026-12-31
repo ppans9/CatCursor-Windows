@@ -1,0 +1,878 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "cc-animal-converter",
+    "version": "0.2.0"
+  },
+  "hookCompiler": {
+    "version": "0.2.0"
+  },
+  "capabilities": [],
+  "families": [
+    {
+      "family": "standard",
+      "note": "no upstream hooks for this family",
+      "hooks": []
+    },
+    {
+      "family": "golden_shaded",
+      "note": "1 lowering function(s)",
+      "hooks": [
+        {
+          "kind": "paint",
+          "name": "golden_shaded.paint",
+          "entry": "shade",
+          "helpers": [
+            "whisker",
+            "paint"
+          ],
+          "loweringFunctionCount": 3,
+          "mode": "core",
+          "capabilities": [],
+          "sourceHash": "ae7ed84aea9a48d7df76a44929ef8908c337fd551a371f316dd47c4321b8118e",
+          "programHashFullRegistry": "636d14cec3d54b009b6a92c996fe449e1e8744ecd3b8b1a2bb460ceedc5c74fd",
+          "stepLimit": 2041,
+          "instructionCount": 2152,
+          "appliedSkins": [],
+          "note": "compiled to core CCIR primitives only"
+        }
+      ]
+    },
+    {
+      "family": "rabbit",
+      "note": "6 lowering function(s)",
+      "hooks": [
+        {
+          "kind": "skull",
+          "name": "rabbit.skull",
+          "entry": "skullTilt",
+          "helpers": [
+            "skull"
+          ],
+          "loweringFunctionCount": 2,
+          "mode": "core",
+          "capabilities": [],
+          "sourceHash": "587251fcf4c70c728a3609ce6ae928493fc31e4df3811e50040c031338a723fc",
+          "programHashFullRegistry": "beab90e11f1383f434e87d6009d5b326fac105b9ee07d34cc3db3881e3b85721",
+          "stepLimit": 56,
+          "instructionCount": 56,
+          "appliedSkins": [],
+          "note": "compiled to core CCIR primitives only"
+        },
+        {
+          "kind": "ears",
+          "name": "rabbit.ears",
+          "entry": "earWeight",
+          "helpers": [
+            "earSplay",
+            "ears"
+          ],
+          "loweringFunctionCount": 3,
+          "mode": "core",
+          "capabilities": [],
+          "sourceHash": "c6e17a2fa11805695726fe467ce5b1c8c555025c41dfe9e7bc1e1142e826830d",
+          "programHashFullRegistry": "ae120b5df83bc346e7829e239b2e988ebfcbb0f692b4831e41be8201133374ac",
+          "stepLimit": 116,
+          "instructionCount": 124,
+          "appliedSkins": [],
+          "note": "compiled to core CCIR primitives only"
+        },
+        {
+          "kind": "lumps",
+          "name": "rabbit.lumps",
+          "entry": "lumpPoint",
+          "helpers": [
+            "lumps"
+          ],
+          "loweringFunctionCount": 2,
+          "mode": "core",
+          "capabilities": [],
+          "sourceHash": "3b9fc3b9264d823079805bb432b443ebc817ba31cf195f0d8d9e78f5b26e11f7",
+          "programHashFullRegistry": "35247b61cc945a1e5907e644f440af75b74357ad943398660316d6407fb05d15",
+          "stepLimit": 68,
+          "instructionCount": 68,
+          "appliedSkins": [],
+          "note": "compiled to core CCIR primitives only"
+        },
+        {
+          "kind": "pose",
+          "name": "rabbit.pose",
+          "entry": "clamp01",
+          "helpers": [
+            "poseScale",
+            "pose"
+          ],
+          "loweringFunctionCount": 3,
+          "mode": "core",
+          "capabilities": [],
+          "sourceHash": "d43b00341940694e56b04711e99bf3f2f4c961cdb9a03f473e27f5a0746ea862",
+          "programHashFullRegistry": "109c53ac7dc716419811b9f007d2b6e99dc39ddc113d83b642df48d1484b2761",
+          "stepLimit": 138,
+          "instructionCount": 153,
+          "appliedSkins": [],
+          "note": "compiled to core CCIR primitives only"
+        },
+        {
+          "kind": "paint",
+          "name": "rabbit.paint",
+          "entry": "furSpot",
+          "helpers": [
+            "paint"
+          ],
+          "loweringFunctionCount": 2,
+          "mode": "core",
+          "capabilities": [],
+          "sourceHash": "d9402eccb4c275697c0b909a44ce682baf01d034c14b70a9de2858656877c458",
+          "programHashFullRegistry": "f91755b89c5a325d2218a8fe6b5dd63975c5bf0082d543196d4fabc6b3136071",
+          "stepLimit": 804,
+          "instructionCount": 804,
+          "appliedSkins": [],
+          "note": "compiled to core CCIR primitives only"
+        },
+        {
+          "kind": "face",
+          "name": "rabbit.face",
+          "entry": "faceScale",
+          "helpers": [
+            "face"
+          ],
+          "loweringFunctionCount": 2,
+          "mode": "core",
+          "capabilities": [],
+          "sourceHash": "5950646c88a2bb7c563ef4059f0cd0ed0a6662a7b9986a05376fcdef17ced094",
+          "programHashFullRegistry": "c04d20bf6995c7ef3fcb289e73eb1c53e328f6a6e1c2a20c67c131f519a5372d",
+          "stepLimit": 107,
+          "instructionCount": 107,
+          "appliedSkins": [],
+          "note": "compiled to core CCIR primitives only"
+        }
+      ]
+    },
+    {
+      "family": "canine",
+      "note": "4 lowering function(s)",
+      "hooks": [
+        {
+          "kind": "pose",
+          "name": "canine.pose",
+          "entry": "clamp01",
+          "helpers": [
+            "poseScale",
+            "pose"
+          ],
+          "loweringFunctionCount": 3,
+          "mode": "core",
+          "capabilities": [],
+          "sourceHash": "42dff5d2b2e6f7e7eaac3f2138bd50ecc5bdfb816861aaf67b903d0f462b8b16",
+          "programHashFullRegistry": "f82dbf28fe5a5403e7426453b484c5e4b7b3958008dc3d26eecf419790c8cbc6",
+          "stepLimit": 138,
+          "instructionCount": 153,
+          "appliedSkins": [],
+          "note": "compiled to core CCIR primitives only"
+        },
+        {
+          "kind": "ears",
+          "name": "canine.ears",
+          "entry": "earWeight",
+          "helpers": [
+            "earSplay",
+            "ears"
+          ],
+          "loweringFunctionCount": 3,
+          "mode": "core",
+          "capabilities": [],
+          "sourceHash": "6c02635690bb072089fa33a6a746da0583804ac534a1303cfaf179ab1cab23bd",
+          "programHashFullRegistry": "f88eceaf3822b8d69f571777b5cfc4292904da151ae198e50de75ffd7408fb65",
+          "stepLimit": 116,
+          "instructionCount": 124,
+          "appliedSkins": [],
+          "note": "compiled to core CCIR primitives only"
+        },
+        {
+          "kind": "skull",
+          "name": "canine.skull",
+          "entry": "skullTilt",
+          "helpers": [
+            "skull"
+          ],
+          "loweringFunctionCount": 2,
+          "mode": "core",
+          "capabilities": [],
+          "sourceHash": "cc49a8145b1d8c9e366a9212e236787363eef017e61774f98d92aafe79d595a7",
+          "programHashFullRegistry": "606038a7e9a3d6ae6343e00af496d94ef67b37451efaf440792b06ef5b0657bb",
+          "stepLimit": 56,
+          "instructionCount": 56,
+          "appliedSkins": [],
+          "note": "compiled to core CCIR primitives only"
+        },
+        {
+          "kind": "paint",
+          "name": "canine.paint",
+          "entry": "paint",
+          "helpers": [],
+          "loweringFunctionCount": 1,
+          "mode": "capability:cc.vector.canine-paint.v1",
+          "capabilities": [
+            "cc.vector.canine-paint.v1"
+          ],
+          "sourceHash": "bdf33bee5be297b13ebf9dad045e8bbccc81a08f594b39e27f3225ed8db1373c",
+          "programHashFullRegistry": "acdff56c52998dcd643365394ebdc8ba19c6e4e77ab8f63321618b8d6661d9c5",
+          "stepLimit": 2,
+          "instructionCount": 2,
+          "appliedSkins": [],
+          "note": "registered capability cc.vector.canine-paint.v1 (whole-hook): Canine vector paint path (dog/pug/dachshund): vector coat markings and facial mask; registered because the upstream helper stack relies on rotated path batches not lowered into core primitives."
+        }
+      ]
+    },
+    {
+      "family": "hamster",
+      "note": "5 lowering function(s)",
+      "hooks": [
+        {
+          "kind": "pose",
+          "name": "hamster.pose",
+          "entry": "clamp01",
+          "helpers": [
+            "poseScale",
+            "pose"
+          ],
+          "loweringFunctionCount": 3,
+          "mode": "core",
+          "capabilities": [],
+          "sourceHash": "71db7517458d35f482a23893b8cd2a0305df6c916aa606a9efae84c5457bfccb",
+          "programHashFullRegistry": "2bbb734b18896eccbb788195b9a95db53b35a4e4613887854eb1e126892c77d3",
+          "stepLimit": 138,
+          "instructionCount": 153,
+          "appliedSkins": [],
+          "note": "compiled to core CCIR primitives only"
+        },
+        {
+          "kind": "ears",
+          "name": "hamster.ears",
+          "entry": "earWeight",
+          "helpers": [
+            "earSplay",
+            "ears"
+          ],
+          "loweringFunctionCount": 3,
+          "mode": "core",
+          "capabilities": [],
+          "sourceHash": "e86a895d2f0b9cf442248fde97c919cafd506c70b69d0f9135dc6473ae26ab06",
+          "programHashFullRegistry": "06bfbcb0c0edc8f6bf2c70031c1d851ac5d8959e95e253fb5c315daf9a4d993d",
+          "stepLimit": 116,
+          "instructionCount": 124,
+          "appliedSkins": [],
+          "note": "compiled to core CCIR primitives only"
+        },
+        {
+          "kind": "skull",
+          "name": "hamster.skull",
+          "entry": "skullTilt",
+          "helpers": [
+            "skull"
+          ],
+          "loweringFunctionCount": 2,
+          "mode": "core",
+          "capabilities": [],
+          "sourceHash": "d9201693f2fc7b590c1902be31ebaeb9c6fa5546b66b981a140825cfa77d32f0",
+          "programHashFullRegistry": "a7e73ff56eaf6b3297a2995b14af22e8cf0ad4bb5b37ba74a575186e2e255d8d",
+          "stepLimit": 56,
+          "instructionCount": 56,
+          "appliedSkins": [],
+          "note": "compiled to core CCIR primitives only"
+        },
+        {
+          "kind": "paint",
+          "name": "hamster.paint",
+          "entry": "pad",
+          "helpers": [
+            "paint"
+          ],
+          "loweringFunctionCount": 2,
+          "mode": "core",
+          "capabilities": [],
+          "sourceHash": "e35edf6b3764336f2650829ea74e0270ba36711b8b777649ffbd8f7a60000566",
+          "programHashFullRegistry": "3c5549c145f9c07d0e7a376afa38bf22ea17cdd1124833dc521318fa856a4b7b",
+          "stepLimit": 188,
+          "instructionCount": 188,
+          "appliedSkins": [],
+          "note": "compiled to core CCIR primitives only"
+        },
+        {
+          "kind": "face",
+          "name": "hamster.face",
+          "entry": "faceScale",
+          "helpers": [
+            "face"
+          ],
+          "loweringFunctionCount": 2,
+          "mode": "core",
+          "capabilities": [],
+          "sourceHash": "41dfb650237ba232e2791ed20209a4916c0e6dc804430cbb43528cf58f3e3162",
+          "programHashFullRegistry": "4d362bc00c0f56a1bd845fe1e60920209dd21d80d04159f29f038c1ce5932af0",
+          "stepLimit": 107,
+          "instructionCount": 107,
+          "appliedSkins": [],
+          "note": "compiled to core CCIR primitives only"
+        }
+      ]
+    },
+    {
+      "family": "calico",
+      "note": "1 lowering function(s)",
+      "hooks": [
+        {
+          "kind": "paint",
+          "name": "calico.paint",
+          "entry": "paint",
+          "helpers": [],
+          "loweringFunctionCount": 1,
+          "mode": "capability:cc.raster.coat-calico.v1",
+          "capabilities": [
+            "cc.raster.coat-calico.v1"
+          ],
+          "sourceHash": "778f5251256e9ef25f204a3c889ce936e0ee93042205b267e411824749384920",
+          "programHashFullRegistry": "fc95973f88a4f5753a545fae7e1e3b8ed6c4fb8b7d10b211e3b0186999c152c7",
+          "stepLimit": 2,
+          "instructionCount": 2,
+          "appliedSkins": [],
+          "note": "registered capability cc.raster.coat-calico.v1 (whole-hook): Calico coat colouring: deterministic procedural sampling of head/tail/body pigment regions over the clipped rig image."
+        }
+      ]
+    },
+    {
+      "family": "panda",
+      "note": "4 lowering function(s)",
+      "hooks": [
+        {
+          "kind": "ears",
+          "name": "panda.ears",
+          "entry": "earWeight",
+          "helpers": [
+            "earSplay",
+            "ears"
+          ],
+          "loweringFunctionCount": 3,
+          "mode": "core",
+          "capabilities": [],
+          "sourceHash": "3b646298d2c3346cfbec8bd176e7adc3073964b25ded0bad0cb98a553a3043e3",
+          "programHashFullRegistry": "44bf0c21dcd019515dfd40836b5bc47967fabfa8dc35bb99e759119aa7f1fd91",
+          "stepLimit": 116,
+          "instructionCount": 124,
+          "appliedSkins": [],
+          "note": "compiled to core CCIR primitives only"
+        },
+        {
+          "kind": "skull",
+          "name": "panda.skull",
+          "entry": "skullTilt",
+          "helpers": [
+            "skull"
+          ],
+          "loweringFunctionCount": 2,
+          "mode": "core",
+          "capabilities": [],
+          "sourceHash": "cc49a8145b1d8c9e366a9212e236787363eef017e61774f98d92aafe79d595a7",
+          "programHashFullRegistry": "606038a7e9a3d6ae6343e00af496d94ef67b37451efaf440792b06ef5b0657bb",
+          "stepLimit": 56,
+          "instructionCount": 56,
+          "appliedSkins": [],
+          "note": "compiled to core CCIR primitives only"
+        },
+        {
+          "kind": "paint",
+          "name": "panda.paint",
+          "entry": "paint",
+          "helpers": [],
+          "loweringFunctionCount": 1,
+          "mode": "capability:cc.raster.coat-mask.v1",
+          "capabilities": [
+            "cc.raster.coat-mask.v1"
+          ],
+          "sourceHash": "9772d03491513ba8c10944dfa10dab6aa6d022020268dfeb1aea1b082a5ab4aa",
+          "programHashFullRegistry": "aae36326f0055c0a1d30ab3fffe90528bb8cfefed3c3e523c0a919049305ca7d",
+          "stepLimit": 2,
+          "instructionCount": 2,
+          "appliedSkins": [],
+          "note": "registered capability cc.raster.coat-mask.v1 (whole-hook): Mask-pattern coat overlay; theme selects panda (black eye patches / ears) or maodie (grey muzzle mask)."
+        },
+        {
+          "kind": "face",
+          "name": "panda.face",
+          "entry": "faceScale",
+          "helpers": [
+            "face"
+          ],
+          "loweringFunctionCount": 2,
+          "mode": "core",
+          "capabilities": [],
+          "sourceHash": "1ede12e8639aab74335bb05498269dac4ba2d2f923cafb3b26058e312a344026",
+          "programHashFullRegistry": "114274443e0a658281bc78a7813501b1d2c4b7d2a9843745557746dd979acda0",
+          "stepLimit": 107,
+          "instructionCount": 107,
+          "appliedSkins": [],
+          "note": "compiled to core CCIR primitives only"
+        }
+      ]
+    },
+    {
+      "family": "maodie",
+      "note": "3 lowering function(s)",
+      "hooks": [
+        {
+          "kind": "ears",
+          "name": "maodie.ears",
+          "entry": "earWeight",
+          "helpers": [
+            "earSplay",
+            "ears"
+          ],
+          "loweringFunctionCount": 3,
+          "mode": "core",
+          "capabilities": [],
+          "sourceHash": "858b5207e6b8c1081d9982ca01855bdbf35ead04fec2cb67300c763516d24ff8",
+          "programHashFullRegistry": "ef74ffdcfe72c8922b163313dccf24ac77aa7d98c7f49cdcc968aaf17bd3a0a3",
+          "stepLimit": 116,
+          "instructionCount": 124,
+          "appliedSkins": [],
+          "note": "compiled to core CCIR primitives only"
+        },
+        {
+          "kind": "paint",
+          "name": "maodie.paint",
+          "entry": "paint",
+          "helpers": [],
+          "loweringFunctionCount": 1,
+          "mode": "capability:cc.raster.coat-mask.v1",
+          "capabilities": [
+            "cc.raster.coat-mask.v1"
+          ],
+          "sourceHash": "9772d03491513ba8c10944dfa10dab6aa6d022020268dfeb1aea1b082a5ab4aa",
+          "programHashFullRegistry": "aae36326f0055c0a1d30ab3fffe90528bb8cfefed3c3e523c0a919049305ca7d",
+          "stepLimit": 2,
+          "instructionCount": 2,
+          "appliedSkins": [],
+          "note": "registered capability cc.raster.coat-mask.v1 (whole-hook): Mask-pattern coat overlay; theme selects panda (black eye patches / ears) or maodie (grey muzzle mask)."
+        },
+        {
+          "kind": "face",
+          "name": "maodie.face",
+          "entry": "faceScale",
+          "helpers": [
+            "face"
+          ],
+          "loweringFunctionCount": 2,
+          "mode": "core",
+          "capabilities": [],
+          "sourceHash": "d7ffe5ce9f9d08bcb73aecdda9faf710e0450b094f2c5ee1295467206e584817",
+          "programHashFullRegistry": "04d3461bba58ddd22508858034d5001cb3278d9f85e8c57f6afe4a5e5c22f974",
+          "stepLimit": 107,
+          "instructionCount": 107,
+          "appliedSkins": [],
+          "note": "compiled to core CCIR primitives only"
+        }
+      ]
+    },
+    {
+      "family": "canine_upstream",
+      "note": "5 lowering function(s)",
+      "hooks": [
+        {
+          "kind": "pose",
+          "name": "canine_upstream.pose",
+          "entry": "clamp01",
+          "helpers": [
+            "poseScale",
+            "pose"
+          ],
+          "loweringFunctionCount": 3,
+          "mode": "core",
+          "capabilities": [],
+          "sourceHash": "4a9f6446fc83b1607cfd77ea217c35d648fd87b528f18eccaac702db31e5f91e",
+          "programHashFullRegistry": "fd56391ef6914d402c0dca93f3223b2ee98f6bf4d533f78bc4c662013cb33159",
+          "stepLimit": 138,
+          "instructionCount": 153,
+          "appliedSkins": [],
+          "note": "compiled to core CCIR primitives only"
+        },
+        {
+          "kind": "ears",
+          "name": "canine_upstream.ears",
+          "entry": "earWeight",
+          "helpers": [
+            "earSplay",
+            "ears"
+          ],
+          "loweringFunctionCount": 3,
+          "mode": "core",
+          "capabilities": [],
+          "sourceHash": "d54b4725299c46276b1bb73b1064a3327dbb49f48a51287b52629c8dc4a023f6",
+          "programHashFullRegistry": "314258a360f33903dd42f16c61c13710bced04925e981bf436a5f7a5a8f7b53b",
+          "stepLimit": 116,
+          "instructionCount": 124,
+          "appliedSkins": [],
+          "note": "compiled to core CCIR primitives only"
+        },
+        {
+          "kind": "skull",
+          "name": "canine_upstream.skull",
+          "entry": "skullTilt",
+          "helpers": [
+            "skull"
+          ],
+          "loweringFunctionCount": 2,
+          "mode": "core",
+          "capabilities": [],
+          "sourceHash": "c92f2c942ef87ba139b521a8d83f95b13b31070a3123b750f996d51753b64e56",
+          "programHashFullRegistry": "d8b45d366b0479835ad3f2901a54594251efc7bf5cdba2a3ceaa18fc0de4c30c",
+          "stepLimit": 56,
+          "instructionCount": 56,
+          "appliedSkins": [],
+          "note": "compiled to core CCIR primitives only"
+        },
+        {
+          "kind": "lumps",
+          "name": "canine_upstream.lumps",
+          "entry": "lumpPoint",
+          "helpers": [
+            "lumps"
+          ],
+          "loweringFunctionCount": 2,
+          "mode": "core",
+          "capabilities": [],
+          "sourceHash": "a5b6a236d9417d775d34ef0ba9d0f84f816bb0e01234ba92a590a20dc34141c5",
+          "programHashFullRegistry": "dc974bd28e3101d7c3ca4f24575c5fccb0554adcd13e904f5190ffd4645195a6",
+          "stepLimit": 68,
+          "instructionCount": 68,
+          "appliedSkins": [],
+          "note": "compiled to core CCIR primitives only"
+        },
+        {
+          "kind": "paint",
+          "name": "canine_upstream.paint",
+          "entry": "paint",
+          "helpers": [],
+          "loweringFunctionCount": 1,
+          "mode": "capability:cc.raster.fur-shade.v1",
+          "capabilities": [
+            "cc.raster.fur-shade.v1"
+          ],
+          "sourceHash": "aa48312fb1b90e579fef8a38557aef5afe77284ebd18b7095700308197e698b2",
+          "programHashFullRegistry": "92e8ecefa6a50348af6a37654aa77a35ce9a6dd2eac5dbe0c19d3bf8d28bc96b",
+          "stepLimit": 2,
+          "instructionCount": 2,
+          "appliedSkins": [],
+          "note": "registered capability cc.raster.fur-shade.v1 (whole-hook): Layered retriever fur shading gradient and cream undercoat washes."
+        }
+      ]
+    },
+    {
+      "family": "silver",
+      "note": "5 lowering function(s)",
+      "hooks": [
+        {
+          "kind": "pose",
+          "name": "silver.pose",
+          "entry": "clamp01",
+          "helpers": [
+            "poseScale",
+            "pose"
+          ],
+          "loweringFunctionCount": 3,
+          "mode": "core",
+          "capabilities": [],
+          "sourceHash": "65736850974c1b4c0b84da99f5889e66a3bfc025921c0ba26ad9d27cfe092555",
+          "programHashFullRegistry": "80ba969387e8e177b5ea990291fe28f2117416615f0ae1a03c55112b5f4cc198",
+          "stepLimit": 138,
+          "instructionCount": 153,
+          "appliedSkins": [],
+          "note": "compiled to core CCIR primitives only"
+        },
+        {
+          "kind": "ears",
+          "name": "silver.ears",
+          "entry": "earWeight",
+          "helpers": [
+            "earSplay",
+            "ears"
+          ],
+          "loweringFunctionCount": 3,
+          "mode": "core",
+          "capabilities": [],
+          "sourceHash": "3b646298d2c3346cfbec8bd176e7adc3073964b25ded0bad0cb98a553a3043e3",
+          "programHashFullRegistry": "44bf0c21dcd019515dfd40836b5bc47967fabfa8dc35bb99e759119aa7f1fd91",
+          "stepLimit": 116,
+          "instructionCount": 124,
+          "appliedSkins": [],
+          "note": "compiled to core CCIR primitives only"
+        },
+        {
+          "kind": "paint",
+          "name": "silver.paint",
+          "entry": "paint",
+          "helpers": [],
+          "loweringFunctionCount": 1,
+          "mode": "core+capability",
+          "capabilities": [
+            "cc.raster.leg-shade.v1",
+            "cc.raster.ear-lining.v1"
+          ],
+          "sourceHash": "cdc0249a8b4fb87c6cbdd989490e01a087a0176200e16cb8846c598f90699cde",
+          "programHashFullRegistry": "76a06cda1ebbf74171f64a614c8654d38c6b4e4ae0c1f452608154a64378227b",
+          "stepLimit": 18,
+          "instructionCount": 18,
+          "appliedSkins": [],
+          "note": "core CCIR primitives plus registered capability call(s): cc.raster.leg-shade.v1, cc.raster.ear-lining.v1"
+        },
+        {
+          "kind": "face",
+          "name": "silver.face",
+          "entry": "faceScale",
+          "helpers": [
+            "face"
+          ],
+          "loweringFunctionCount": 2,
+          "mode": "core",
+          "capabilities": [],
+          "sourceHash": "1ede12e8639aab74335bb05498269dac4ba2d2f923cafb3b26058e312a344026",
+          "programHashFullRegistry": "114274443e0a658281bc78a7813501b1d2c4b7d2a9843745557746dd979acda0",
+          "stepLimit": 107,
+          "instructionCount": 107,
+          "appliedSkins": [],
+          "note": "compiled to core CCIR primitives only"
+        },
+        {
+          "kind": "tailPaint",
+          "name": "silver.tailPaint",
+          "entry": "tailPaint",
+          "helpers": [],
+          "loweringFunctionCount": 1,
+          "mode": "capability:cc.raster.tail-material.v1",
+          "capabilities": [
+            "cc.raster.tail-material.v1"
+          ],
+          "sourceHash": "0ac90216d456f554e04d373b48d12c85997b85b0a5bfeec515976353941caf82",
+          "programHashFullRegistry": "df464053f078f7c05f2eceafd8e55164910ec969a3a59e4ddcca737b8f5b265c",
+          "stepLimit": 2,
+          "instructionCount": 2,
+          "appliedSkins": [],
+          "note": "registered capability cc.raster.tail-material.v1 (whole-hook): Silver shaded tail material gradient and ring pattern."
+        }
+      ]
+    },
+    {
+      "family": "devon",
+      "note": "5 lowering function(s)",
+      "hooks": [
+        {
+          "kind": "pose",
+          "name": "devon.pose",
+          "entry": "clamp01",
+          "helpers": [
+            "poseScale",
+            "pose"
+          ],
+          "loweringFunctionCount": 3,
+          "mode": "core",
+          "capabilities": [],
+          "sourceHash": "2915df6c4cc43c5af12e4cde4946438de576a09088406f8be96c5c9b67342ed6",
+          "programHashFullRegistry": "3a5706a8ba46abb66b0d54aa5d9142398a31d6a658864020538db38fcd8e2513",
+          "stepLimit": 138,
+          "instructionCount": 153,
+          "appliedSkins": [],
+          "note": "compiled to core CCIR primitives only"
+        },
+        {
+          "kind": "ears",
+          "name": "devon.ears",
+          "entry": "earWeight",
+          "helpers": [
+            "earSplay",
+            "ears"
+          ],
+          "loweringFunctionCount": 3,
+          "mode": "core",
+          "capabilities": [],
+          "sourceHash": "83e1cd00f2ee60ca76dcfa99c02df7887b2cea9fe018b26dd0f6684539a34286",
+          "programHashFullRegistry": "f49951bb8223ca2c1d6d5a90da1c7eb485f7d31be2182249f748976acc77e63d",
+          "stepLimit": 116,
+          "instructionCount": 124,
+          "appliedSkins": [],
+          "note": "compiled to core CCIR primitives only"
+        },
+        {
+          "kind": "tailShape",
+          "name": "devon.tailShape",
+          "entry": "tailBend",
+          "helpers": [
+            "tailShape"
+          ],
+          "loweringFunctionCount": 2,
+          "mode": "core",
+          "capabilities": [],
+          "sourceHash": "1357a588bc8dea7bec98a95eaa1edc18f80a5644076a21e772e7bfe70e79bc84",
+          "programHashFullRegistry": "c39324bf8a128e3fccc7e57f5ffbf842347555a701c4875da32679d52c63be4e",
+          "stepLimit": 42,
+          "instructionCount": 42,
+          "appliedSkins": [],
+          "note": "compiled to core CCIR primitives only"
+        },
+        {
+          "kind": "paint",
+          "name": "devon.paint",
+          "entry": "paint",
+          "helpers": [],
+          "loweringFunctionCount": 1,
+          "mode": "core+capability",
+          "capabilities": [
+            "cc.raster.leg-shade.v1",
+            "cc.raster.ear-lining.v1"
+          ],
+          "sourceHash": "cdc0249a8b4fb87c6cbdd989490e01a087a0176200e16cb8846c598f90699cde",
+          "programHashFullRegistry": "76a06cda1ebbf74171f64a614c8654d38c6b4e4ae0c1f452608154a64378227b",
+          "stepLimit": 18,
+          "instructionCount": 18,
+          "appliedSkins": [],
+          "note": "core CCIR primitives plus registered capability call(s): cc.raster.leg-shade.v1, cc.raster.ear-lining.v1"
+        },
+        {
+          "kind": "face",
+          "name": "devon.face",
+          "entry": "faceScale",
+          "helpers": [
+            "face"
+          ],
+          "loweringFunctionCount": 2,
+          "mode": "core",
+          "capabilities": [],
+          "sourceHash": "2796cc81d065976012796ef95305502bf7a02be40466b2ab05d7298c1776c02b",
+          "programHashFullRegistry": "5bbe2e9a8f68065d41816ab921c3e06594e73d713ee807f5beaf9270e2dffebc",
+          "stepLimit": 107,
+          "instructionCount": 107,
+          "appliedSkins": [],
+          "note": "compiled to core CCIR primitives only"
+        }
+      ]
+    },
+    {
+      "family": "longhair",
+      "note": "6 lowering function(s)",
+      "hooks": [
+        {
+          "kind": "pose",
+          "name": "longhair.pose",
+          "entry": "clamp01",
+          "helpers": [
+            "poseScale",
+            "pose"
+          ],
+          "loweringFunctionCount": 3,
+          "mode": "core",
+          "capabilities": [],
+          "sourceHash": "55e5e6d9ea433d04cfae0fc7c92a87679fce36d3f45240f9bb090a2407e2f711",
+          "programHashFullRegistry": "2c4cf5a6bf2668468fc401ef1c4acace8ec8a97d315eed12c500740dc3449d19",
+          "stepLimit": 138,
+          "instructionCount": 153,
+          "appliedSkins": [],
+          "note": "compiled to core CCIR primitives only"
+        },
+        {
+          "kind": "ears",
+          "name": "longhair.ears",
+          "entry": "earWeight",
+          "helpers": [
+            "earSplay",
+            "ears"
+          ],
+          "loweringFunctionCount": 3,
+          "mode": "core",
+          "capabilities": [],
+          "sourceHash": "d225fe66166487e3633890f2c5b682527112a20a8dbfc3fcf4d31c567cf992c7",
+          "programHashFullRegistry": "e5e278fde7408295a7c47d0893a6f5239d366335772bf4162f68c8b4a3ee27d7",
+          "stepLimit": 116,
+          "instructionCount": 124,
+          "appliedSkins": [],
+          "note": "compiled to core CCIR primitives only"
+        },
+        {
+          "kind": "lumps",
+          "name": "longhair.lumps",
+          "entry": "lumpPoint",
+          "helpers": [
+            "lumps"
+          ],
+          "loweringFunctionCount": 2,
+          "mode": "core",
+          "capabilities": [],
+          "sourceHash": "6d27bb4235668d35c63820e0bf081315943a78e340699661ad842d82c3468b0b",
+          "programHashFullRegistry": "317a613ce14c2bf37dc7a21c9cbb3cee9fcc50b754c397c52994966c0d47015a",
+          "stepLimit": 68,
+          "instructionCount": 68,
+          "appliedSkins": [],
+          "note": "compiled to core CCIR primitives only"
+        },
+        {
+          "kind": "tailRadius",
+          "name": "longhair.tailRadius",
+          "entry": "radiusScale",
+          "helpers": [
+            "tailRadius"
+          ],
+          "loweringFunctionCount": 2,
+          "mode": "core",
+          "capabilities": [],
+          "sourceHash": "14da563efcda5b5731e35fe267ea15d7a00e65e8cd3e54b5563d29b9a5db72ca",
+          "programHashFullRegistry": "e5e1839530cbc7be83368988e913f6f4c09cdbc2db9c5b2d13051672d56acde7",
+          "stepLimit": 44,
+          "instructionCount": 44,
+          "appliedSkins": [],
+          "note": "compiled to core CCIR primitives only"
+        },
+        {
+          "kind": "paint",
+          "name": "longhair.paint",
+          "entry": "paint",
+          "helpers": [],
+          "loweringFunctionCount": 1,
+          "mode": "core+capability",
+          "capabilities": [
+            "cc.raster.leg-shade.v1",
+            "cc.raster.ear-lining.v1"
+          ],
+          "sourceHash": "cdc0249a8b4fb87c6cbdd989490e01a087a0176200e16cb8846c598f90699cde",
+          "programHashFullRegistry": "76a06cda1ebbf74171f64a614c8654d38c6b4e4ae0c1f452608154a64378227b",
+          "stepLimit": 18,
+          "instructionCount": 18,
+          "appliedSkins": [],
+          "note": "core CCIR primitives plus registered capability call(s): cc.raster.leg-shade.v1, cc.raster.ear-lining.v1"
+        },
+        {
+          "kind": "face",
+          "name": "longhair.face",
+          "entry": "faceScale",
+          "helpers": [
+            "face"
+          ],
+          "loweringFunctionCount": 2,
+          "mode": "core",
+          "capabilities": [],
+          "sourceHash": "1ede12e8639aab74335bb05498269dac4ba2d2f923cafb3b26058e312a344026",
+          "programHashFullRegistry": "114274443e0a658281bc78a7813501b1d2c4b7d2a9843745557746dd979acda0",
+          "stepLimit": 107,
+          "instructionCount": 107,
+          "appliedSkins": [],
+          "note": "compiled to core CCIR primitives only"
+        }
+      ]
+    }
+  ],
+  "skins": [
+    {
+      "key": "baitang",
+      "coat": "baitang",
+      "hookFamily": "standard",
+      "capabilities": [],
+      "hooks": []
+    }
+  ]
+}
