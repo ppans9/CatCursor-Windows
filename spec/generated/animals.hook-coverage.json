@@ -1808,6 +1808,13 @@
           "instructionCount": 107
         }
       ]
+    },
+    {
+      "key": "baitang",
+      "coat": "baitang",
+      "hookFamily": "standard",
+      "capabilities": [],
+      "hooks": []
     }
   ]
 }

@@ -246,3 +246,20 @@ function smoothStep(t,a,b){
     return v*v*(3-2*v);
 }
 module.exports={stylePose};
+
+// 白糖 (Baitang): a cream-orange-and-white cat, step 1 "coat-only" skin.
+// Registered onto the base cat model so it reuses every classic and shared
+// rest clip; palette sampled from the owner's photos (lighting-neutralized).
+CatRig.addAnimal('cat', {
+    coats: { baitang: {
+        label: '白糖',
+        fur: '#F1D3A6',
+        rim: '#C2945F',
+        eye: '#C2CC7E',
+        lid: '#6B4A26',
+        pupil: '#20241A',
+        spin: [[252, 248, 240], [214, 170, 110]],
+        stripe: '#DFB786',
+        mouth: '#A05A50',
+    } },
+});
