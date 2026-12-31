@@ -70,7 +70,33 @@ jobs:
 
       - name: Build release package
         shell: pwsh
-        run: .\tools\build.ps1
+        run: |
+          $ErrorActionPreference = 'Continue'
+          $log = Join-Path $env:GITHUB_WORKSPACE 'build-log.txt'
+          try {
+            & .\tools\build.ps1 2>&1 | Tee-Object -FilePath $log
+            if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          } catch {
+            "BUILD FAILED: $($_ | Out-String)" | Out-File $log -Append
+            exit 1
+          }
+
+      - name: Upload build log on failure
+        if: failure()
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $PSNativeCommandUseErrorActionPreference = $false
+          $log = Join-Path $env:GITHUB_WORKSPACE 'build-log.txt'
+          if (-not (Test-Path $log)) { Write-Host 'no build log captured'; exit 0 }
+          Compress-Archive -Path $log -DestinationPath build-log.zip -Force
+          & gh release view baitang --repo $env:GITHUB_REPOSITORY 2>$null | Out-Null
+          if ($LASTEXITCODE -eq 0) {
+            & gh release upload baitang build-log.zip --clobber
+          } else {
+            & gh release create baitang build-log.zip --title "白糖 build diagnostics" --notes "CI failure logs" --prerelease
+          }
 
       - name: 'Spec release gates: size budgets'
         shell: pwsh
