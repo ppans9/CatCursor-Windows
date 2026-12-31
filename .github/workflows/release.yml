@@ -68,6 +68,10 @@ jobs:
         shell: pwsh
         run: node spec/tools/bench-gate.cjs --runs 3 --out spec/reports/performance-report.json
 
+      - name: Generate gait envelopes for all skins
+        shell: cmd
+        run: tools\generate-gait-envelopes.cmd
+
       - name: Build release package
         shell: pwsh
         run: |
@@ -176,9 +180,9 @@ jobs:
           & gh release view baitang --repo $env:GITHUB_REPOSITORY 2>$null | Out-Null
           if ($LASTEXITCODE -eq 0) {
             Write-Host "Prerelease baitang exists; uploading assets with --clobber."
-            & gh release upload baitang dist/CatCursor-Windows-x64.zip dist/native/CatCursor.exe dist/checksums.txt --clobber
+            & gh release upload baitang dist/CatCursor-Windows-x64.zip dist/native/CatCursor.exe dist/checksums.txt src/rig/gait_envelope_gen.h --clobber
           } else {
             Write-Host "Creating prerelease baitang."
-            & gh release create baitang dist/CatCursor-Windows-x64.zip dist/native/CatCursor.exe dist/checksums.txt --title "白糖 build (Baitang skin)" --notes "Auto-built from the baitang branch. Adds the 白糖 (cream-orange) skin." --prerelease
+            & gh release create baitang dist/CatCursor-Windows-x64.zip dist/native/CatCursor.exe dist/checksums.txt src/rig/gait_envelope_gen.h --title "白糖 build (Baitang skin)" --notes "Auto-built from the baitang branch. Adds the 白糖 (cream-orange) skin." --prerelease
           }
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
