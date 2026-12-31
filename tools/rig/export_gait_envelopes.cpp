@@ -80,12 +80,16 @@ int main(int argc, char** argv) {
         };
         for (int k : kinds) {
             if (k >= NK_PushIdle) {
-                int n = 0;
-                const auto* rc = ccgen::restClipsFor(coat, n);
-                for (int i = 0; i < n; ++i)
-                    if (rc[i].kind == k) addClip(k, rc[i].dirs, rc[i].count);
-                const auto* sh = ccgen::findSharedRestClip(k);
-                if (sh) addClip(k, sh->dirs, sh->count);
+                // The retired rest_clips_gen.h API is gone; read per-skin clip
+                // shapes from the active CatPack exactly like the runtime does
+                // (pet.h/graphics.h). clipShape fails for skins that lack the
+                // clip, which is the desired skip-and-continue behavior.
+                const char* contract = catpack_host::restContract(k);
+                if (!contract) continue;
+                const int dirs = catpack_host::restDirs(k);
+                int count = 0;
+                if (catpack_host::clipShape(coats[coat].key, contract, dirs, count))
+                    addClip(k, dirs, count);
             } else {
                 const auto* ci = &cc::clipTable()[k];
                 addClip(k, ci->dirs, ci->count);
