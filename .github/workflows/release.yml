@@ -69,8 +69,13 @@ jobs:
         run: node spec/tools/bench-gate.cjs --runs 3 --out spec/reports/performance-report.json
 
       - name: Generate gait envelopes for all skins
-        shell: cmd
-        run: tools\generate-gait-envelopes.cmd
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Continue'
+          $log = Join-Path $env:GITHUB_WORKSPACE 'envgen-log.txt'
+          $out = & cmd /c "tools\generate-gait-envelopes.cmd" 2>&1
+          $out | Tee-Object -FilePath $log
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
       - name: Build release package
         shell: pwsh
@@ -92,9 +97,9 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           $PSNativeCommandUseErrorActionPreference = $false
-          $log = Join-Path $env:GITHUB_WORKSPACE 'build-log.txt'
-          if (-not (Test-Path $log)) { Write-Host 'no build log captured'; exit 0 }
-          Compress-Archive -Path $log -DestinationPath build-log.zip -Force
+          $logs = @('build-log.txt','envgen-log.txt') | Where-Object { Test-Path (Join-Path $env:GITHUB_WORKSPACE $_) }
+          if (-not $logs) { Write-Host 'no logs captured'; exit 0 }
+          Compress-Archive -Path ($logs | ForEach-Object { Join-Path $env:GITHUB_WORKSPACE $_ }) -DestinationPath build-log.zip -Force
           & gh release view baitang --repo $env:GITHUB_REPOSITORY 2>$null | Out-Null
           if ($LASTEXITCODE -eq 0) {
             & gh release upload baitang build-log.zip --clobber
