@@ -12,7 +12,7 @@
     "version": "0.2.0"
   },
   "upstream": {
-    "commit": "50f9cbd147aa98ba9d61cfeff6cad5a8e76769d5",
+    "commit": "a38e279c16f74e99e774b9ed82a75bbc13640851",
     "files": [
       {
         "path": "Resources/upstream/breed_rest.cjs",
