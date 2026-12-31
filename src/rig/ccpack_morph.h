@@ -353,6 +353,12 @@ inline void morphEarsFn(int side, const cc::Pose::Ear& pe, const void* ctx, std:
     } else if (key == "longhair") {
         static const MorphEarCfg C{17, 19.5, 12, 20, 7.9, 2, 0, 0, 0};
         out = ncEars(C, side, pe);
+    } else if (key == "xuanfeng") {
+        // 玄凤鹦鹉 crest: two tall lobes flanking the head center with a gap,
+        // plus a second shorter tier — reads as the swept-back cockatiel crest.
+        out.clear();
+        out.push_back({side * 7.0, 31.0, 2.0, 0.0, side * 0.15, 4.2, 14.0, 4.5});
+        out.push_back({side * 11.5, 25.0, 0.0, 0.0, side * 0.35, 3.6, 9.0, 3.5});
     }
 }
 

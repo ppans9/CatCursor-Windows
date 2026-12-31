@@ -263,3 +263,25 @@ CatRig.addAnimal('cat', {
         mouth: '#A05A50',
     } },
 });
+
+// 玄凤 (Xuanfeng / cockatiel): a lutino cockatiel built on the cat rig.
+// Body proportions ride the pack SPECS (dims below). The crest is C++-side
+// geometry: see the "xuanfeng" branch in src/rig/ccpack_morph.h morphEarsFn —
+// deliberately NOT defined as a JS ears() hook so the skin can stay on the
+// hook-free 'standard' family (fail-closed converter rules).
+CatRig.addAnimal('xuanfeng', {
+    coats: { xuanfeng: {
+        label: '玄凤鹦鹉',
+        fur: '#F1E3A2',
+        rim: '#C9A85C',
+        eye: '#2E2620',
+        lid: '#3A2E1E',
+        pupil: '#14100A',
+        spin: [[252, 248, 240], [214, 170, 110]],
+        mouth: '#8A5A50',
+    } },
+    eyes: true,
+    mouth: true,
+    dim: { skull: [24, 22, 22], tailLen: 66, tailR0: 3.0, tailR1: 1.1 },
+    body: { pelvis: [13.5, 16], mid: [14, 17], chest: [13, 15.5], paw: 3.8 },
+});

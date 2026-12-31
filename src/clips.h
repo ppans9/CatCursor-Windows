@@ -26,6 +26,7 @@ constexpr Coat coats[] = {
     {"devon", L"三花德文", L"Devon Rex Calico"},
     {"longhair", L"蓝灰英长", L"Blue-Gray British Longhair"},
     {"baitang", L"白糖", L"Baitang"},
+    {"xuanfeng", L"玄凤", L"Cockatiel"},
 };
 constexpr int kNumCoats = sizeof(coats) / sizeof(coats[0]);
 

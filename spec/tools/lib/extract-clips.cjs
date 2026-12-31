@@ -9,7 +9,7 @@ const { CAPABILITY_IDS } = require('./capabilities.cjs');
 
 const HOOK_NAMES = ['face', 'faceUnder', 'ears', 'skull', 'paint', 'pose', 'lumps', 'tailPaint', 'tailShape', 'tailRadius'];
 const SKIN_HOOK_FAMILY = {
-    black: 'standard', orange: 'standard', baitang: 'standard',
+    black: 'standard', orange: 'standard', baitang: 'standard', xuanfeng: 'standard',
     golden: 'golden_shaded', rabbit: 'rabbit',
     calico: 'calico', panda: 'panda', maodie: 'maodie',
     dog: 'canine', pug: 'canine', dachshund: 'canine',

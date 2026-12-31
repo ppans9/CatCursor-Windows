@@ -14,5 +14,6 @@
   {"key":"silver","title":"银渐层","rig":"local","coat":"silver","animal":"silver"},
   {"key":"devon","title":"三花德文","rig":"local","coat":"devon","animal":"devon"},
   {"key":"longhair","title":"蓝灰英长","rig":"local","coat":"longhair","animal":"longhair"},
-  {"key":"baitang","title":"白糖","rig":"local","coat":"baitang","animal":"cat"}
+  {"key":"baitang","title":"白糖","rig":"local","coat":"baitang","animal":"cat"},
+  {"key":"xuanfeng","title":"玄凤","rig":"local","coat":"xuanfeng","animal":"xuanfeng"}
 ]
